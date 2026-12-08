@@ -23,14 +23,10 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 - Facilitar a descoberta de jogos disponíveis gratuitamente.
 - Proporcionar uma interface intuitiva e acessível.
 
-## ⚖️ Aviso Legal
-
-Este projeto possui fins exclusivamente acadêmicos e humorísticos, sem qualquer vínculo com a Valve ou a Steam e sem a intenção de distribuir cópias não autorizadas de jogos.
-
-**Aqui, o único crime é pagar caro em jogo ruim.**
-
 ## 📅 Dias de Trabalho legais
 
 ### Dia 1 (08/12/2026)
-- Criação do tema
-- Criação do documento Redme
+- Definição do tema do projeto.
+- Criação e elaboração do README.
+
+**Aqui, o único crime é pagar caro em jogo ruim.**
