@@ -29,4 +29,9 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 - Definição do tema do projeto.
 - Criação e elaboração do README.
 
+### Dia 2 (11/12/2026)
+- Criação e elaboração dos arquivos principais
+- Definição da semantica do HTML
+- Criação do design da logo
+
 **Aqui, o único crime é pagar caro em jogo ruim.**
