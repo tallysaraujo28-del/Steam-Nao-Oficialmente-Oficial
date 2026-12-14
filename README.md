@@ -34,4 +34,8 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 - Definição da semantica do HTML
 - Criação do design da logo
 
+### Dia 3 (14/12/2026)
+- Edição no HTML e CSS
+- Adição de novas imagens
+
 **Aqui, o único crime é pagar caro em jogo ruim.**
