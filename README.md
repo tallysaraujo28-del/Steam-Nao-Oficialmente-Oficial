@@ -1,5 +1,4 @@
-# <img width="24" alt="Icone" src="https://github.com/user-attachments/assets/795863f5-1d51-4698-8413-025ad23440fc" />
-'> Steam Não Oficialmente Oficial
+# <img width="32" alt="Icone" src="https://github.com/user-attachments/assets/795863f5-1d51-4698-8413-025ad23440fc" /> Steam Não Oficialmente Oficial
 
 **SHHHHH!** Não conte para a Valve!
 
