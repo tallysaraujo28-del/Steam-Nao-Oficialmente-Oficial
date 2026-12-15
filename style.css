@@ -1,0 +1,57 @@
+body{
+    background-color: black;
+    color: #ffffff;
+}
+
+.logo{
+    width: 45px;
+    height: 100px;
+}
+
+.card {
+    min-width: 100%;
+    background: linear-gradient(to bottom, #163864, #2e516e);
+    display: flex;
+}
+
+.card-info{
+    width: 35%;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img{
+    width: 65%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.carrossel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.anterior, .proximo{
+    background: linear-gradient(to right, #16263b, #2e516e);
+    color: white;
+    border: none;
+    font-size: 30px;
+    width: 45px;
+    height: 100px;
+    cursor: pointer;
+}
+
+.carrossel-cards {
+    display: flex;
+    transition: transform 0.5s ease;
+    transform: translateX(0%);
+}
+
+.carrossel-container {
+    width: 900px;
+    overflow: hidden;
+}
