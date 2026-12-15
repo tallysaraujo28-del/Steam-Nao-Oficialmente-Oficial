@@ -8,6 +8,7 @@ Um trabalho de desenvolvimento de um catálogo de jogos oficialmente oficiais, e
 
 - Tallys Rafael Silva de Araújo
 - Martiniano Soares Dantas
+- Allejanndro Sandro de Araujo Azevedo
 
 ## 🎮 Tema: Catálogo de Jogos Oficiais Não Oficiais
 
