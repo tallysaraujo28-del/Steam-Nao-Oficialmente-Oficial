@@ -51,3 +51,28 @@ indicadores.forEach((botao, posisao) => {
         carrotrans()
     })
 })
+
+
+// Página de suporte
+
+const formulario = document.querySelector('#formulario-suporte');
+
+const resposta = document.querySelector('#resposta-formulario');
+
+if (formulario) {
+
+    
+    formulario.addEventListener('submit', (evento) => {
+
+        evento.preventDefault();
+
+        const nome = document.querySelector('#nome').value;
+
+        resposta.textContent = `Obrigado, ${nome}! Sua mensagem foi registrada com sucesso.`;
+
+        formulario.reset();
+
+    });
+
+}
+
