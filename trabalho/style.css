@@ -336,14 +336,8 @@ body{
     color: #c7d5e0;
 }
 
-.contato a,
 .contato span {
     color: #ffffff;
-    text-decoration: none;
-}
-
-.contato a:hover {
-    color: #66c0f4;
 }
 
 /* Formulário */
@@ -443,5 +437,7 @@ body{
     .suporte__formulario {
         padding: 15px;
     }
+
 }
+
 
