@@ -274,3 +274,174 @@ body{
         font-size: 25px;
     }
 }
+
+
+/* Página de suporte */
+
+.suporte {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Introdução */
+
+.suporte__introducao {
+    background-color: #163864;
+    text-align: center;
+    padding: 30px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.suporte__introducao h1 {
+    color: #66c0f4;
+    font-size: 28px;
+}
+
+.suporte__introducao p {
+    color: #c7d5e0;
+    line-height: 1.5;
+}
+
+/* Contatos */
+
+.suporte__contatos h2,
+.suporte__formulario h2 {
+    font-size: 20px;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.contatos__cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contato {
+    background-color: #163864;
+    padding: 20px;
+    border-radius: 5px;
+    flex: 1 1 40%;
+    box-sizing: border-box;
+}
+
+.contato h3 {
+    color: #66c0f4;
+}
+
+.contato p {
+    color: #c7d5e0;
+}
+
+.contato a,
+.contato span {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.contato a:hover {
+    color: #66c0f4;
+}
+
+/* Formulário */
+
+.suporte__formulario {
+    background-color: #163864;
+    padding: 25px;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+
+.suporte__formulario h2 {
+    color: #66c0f4;
+}
+
+.suporte__formulario p {
+    color: #c7d5e0;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    background-color: #343f4c;
+    color: #ffffff;
+    border: 1px solid #52616e;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #c7d5e0;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.suporte__formulario button {
+    background-color: #1a9fff;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.suporte__formulario button:hover {
+    background-color: #66c0f4;
+}
+
+#resposta-formulario {
+    margin-top: 15px;
+    color: #66c0f4;
+}
+
+/* Rodapé */
+
+.rodape {
+    background-color: #163864;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    color: #95abc9;
+    font-size: 13px;
+}
+
+/* Celulares */
+
+@media (max-width: 768px) {
+
+    .suporte {
+        padding: 15px;
+    }
+
+    .contatos__cards {
+        flex-direction: column;
+    }
+
+    .suporte__introducao h1 {
+        font-size: 23px;
+    }
+
+    .suporte__formulario {
+        padding: 15px;
+    }
+}
+
