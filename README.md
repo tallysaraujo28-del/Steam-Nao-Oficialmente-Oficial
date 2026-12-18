@@ -48,11 +48,19 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 
 ### Dia 4 (17/12/2026)
 - Melhorando o projeto
-- concluindo o trabalho
+- Criação da pagina Sobre.html
 #### Integrantes envolvidos
 - Tallys Rafael
 - Martiniano Dantas
 - Allejanndro Sandro
+  
+### Dia 5 (18/12/2026)
+- Melhorando o projeto
+- concluindo o trabalho
+- Gravação do video
+#### Integrantes envolvidos
+- Tallys Rafael
+- Martiniano Dantas
 
 ## Uso de IA
 - dicas de nomenclatura
@@ -65,10 +73,10 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 ### Testes realizandos durante o projento
 - Menu Inicial funcionando
 - Pagina interativa
-- imagem exibidas correntamente
+- Imagem exibidas correntamente
 - Adaptação a telas menores
 - Array de objetos
 - Registro de eventos utilizando addEventListener
-- funções com responsabilidades claras
+- Funções com responsabilidades claras
 
 **Aqui, o único crime é pagar caro em jogo ruim.**
