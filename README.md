@@ -50,4 +50,8 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 - aprendendo os conceitos
 - Corrijindo o Redme
 
+## checklist
+
+- 
+
 **Aqui, o único crime é pagar caro em jogo ruim.**
