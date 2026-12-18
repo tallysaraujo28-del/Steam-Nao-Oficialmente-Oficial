@@ -27,26 +27,32 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 ## 📅 Dias de Trabalho legais
 
 ### Dia 1 (08/12/2026)
-
-### Integrantes envolvidos
-- Tallys Rafael
-- Martiniano Dantas
-  
 - Definição do tema do projeto.
 - Criação e elaboração do README.
-
+#### Integrantes envolvidos
+- Tallys Rafael
+- Martiniano Dantas
 ### Dia 2 (11/12/2026)
 - Criação e elaboração dos arquivos principais
 - Definição da semantica do HTML
 - Criação do design da logo
+#### Integrantes envolvidos
+- Martiniano Dantas
 
 ### Dia 3 (14/12/2026)
 - Edição no HTML e CSS
 - Adição de novas imagens
+#### Integrantes envolvidos
+- Tallys Rafael
+- Martiniano Dantas
 
 ### Dia 4 (17/12/2026)
 - Melhorando o projeto
 - concluindo o trabalho
+#### Integrantes envolvidos
+- Tallys Rafael
+- Martiniano Dantas
+- Allejanndro Sandro
 
 ## Uso de IA
 - dicas de nomenclatura
