@@ -27,6 +27,11 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 ## 📅 Dias de Trabalho legais
 
 ### Dia 1 (08/12/2026)
+
+### Integrantes envolvidos
+- Tallys Rafael
+- Martiniano Dantas
+  
 - Definição do tema do projeto.
 - Criação e elaboração do README.
 
