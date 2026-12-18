@@ -78,5 +78,6 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 - Array de objetos
 - Registro de eventos utilizando addEventListener
 - Funções com responsabilidades claras
+- Não conseguimos realizar todos os requisitos 
 
 **Aqui, o único crime é pagar caro em jogo ruim.**
