@@ -59,7 +59,7 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 - concluindo o trabalho
 - Gravação do video
 #### Integrantes envolvidos
-- Tallys Rafael
+- Tallys Rafael (Maior contribuído)
 - Martiniano Dantas
 
 ## Uso de IA
