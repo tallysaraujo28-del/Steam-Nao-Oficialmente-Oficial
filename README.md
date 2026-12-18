@@ -39,4 +39,15 @@ Inspirado na Steam, mas sem qualquer vínculo oficial com ela, o projeto apresen
 - Edição no HTML e CSS
 - Adição de novas imagens
 
+### Dia 4 (17/12/2026)
+- Melhorando o projeto
+- concluindo o trabalho
+
+## Uso de IA
+- dicas de nomenclatura
+- duvidas sobre o projeto em geral
+- uso de atributos mais avançados
+- aprendendo os conceitos
+- Corrijindo o Redme
+
 **Aqui, o único crime é pagar caro em jogo ruim.**
